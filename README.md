@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I'm Satwika! 👋
 
-<!--
-**kavalisatwikamudhiraj-ctrl/kavalisatwikamudhiraj-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year B.Tech Civil Engineering Student
 
-Here are some ideas to get you started:
+🏗️ Aspiring Civil Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+- Passionate about Civil Engineering and its applications.
+- Interested in structural design, building construction and site engineering.
+- Eager to learn new technologies and gain practical industry experience.
+- Interested in working on real-world engineering projects.
+
+Skills & Software I'm Learning
+
+- AutoCAD
+- Revit
+- ETABS
+- STAAD.Pro
+
+Areas of Interest
+
+- Structural Engineering
+- Building Planning and Design
+- Construction Management
+- Site Engineering
+- Quantity Surveying
+
+Currently Learning
+
+- Civil Engineering Software
+- Structural Analysis and Design
+- Construction Practices
+
+📍 Hyderabad, Telangana, India
